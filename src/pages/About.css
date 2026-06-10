@@ -1,0 +1,53 @@
+.about-page {
+  padding: 4rem 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .about-page {
+    padding: 4rem 1.5rem;
+  }
+}
+
+.about-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .about-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.about-card {
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.about-icon {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  width: 44px;
+  border-radius: 0.9rem;
+  background: var(--accent);
+  color: var(--brand);
+  margin-bottom: 1rem;
+}
+
+.about-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.about-desc {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}

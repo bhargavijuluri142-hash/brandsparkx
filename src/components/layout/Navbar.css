@@ -1,0 +1,98 @@
+.nav-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+}
+.nav-bar {
+  max-width: 72rem;
+  margin: 0.75rem auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+}
+@media (min-width: 640px) { .nav-bar { padding: 0.75rem 1.5rem; } }
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.nav-logo {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  width: 36px;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 20px -8px rgba(99, 102, 241, 0.6);
+}
+.nav-brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.nav-brand-name { font-family: "Space Grotesk"; font-weight: 700; font-size: 1rem; letter-spacing: -0.02em; }
+.nav-brand-tag { color: var(--muted-foreground); font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; }
+
+.nav-links {
+  display: none;
+  gap: 0.25rem;
+  align-items: center;
+}
+@media (min-width: 768px) { .nav-links { display: flex; } }
+
+.nav-link {
+  position: relative;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  transition: color 0.15s;
+}
+.nav-link:hover { color: var(--foreground); }
+.nav-link-active { color: var(--foreground); }
+.nav-pill {
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  border-radius: 0.5rem;
+  z-index: 0;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.nav-icon-btn {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  width: 36px;
+  border-radius: 0.5rem;
+  color: var(--foreground);
+  transition: background-color 0.15s;
+}
+.nav-icon-btn:hover { background-color: var(--accent); }
+.nav-menu-btn { display: grid; }
+.nav-cta { display: none; padding: 0.5rem 1rem; }
+@media (min-width: 640px) { .nav-cta { display: inline-flex; } }
+@media (min-width: 768px) { .nav-menu-btn { display: none; } }
+
+.nav-mobile {
+  max-width: 72rem;
+  margin: 0.5rem auto 0;
+  border-radius: 1rem;
+  padding: 0.625rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+@media (min-width: 768px) { .nav-mobile { display: none; } }
+.nav-mobile-link {
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+.nav-mobile-link-active { background: var(--accent); color: var(--foreground); }
